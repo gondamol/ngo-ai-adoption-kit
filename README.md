@@ -6,14 +6,14 @@ A practical, ready-to-adapt set of documents for a small Kenyan NGO that wants i
 
 **[Case study](https://gondamol.github.io/projects/ai-applications/ngo-ai-adoption-kit/)** · **[Download the kit (PDF)](dist/GPAK_AI_adoption_kit.pdf)** · **[Staff decision guide, English and Kiswahili (PDF)](dist/staff_decision_guide.pdf)**
 
-> **Status: draft v0.1 for review.** Prepared for GPAK's management and advisory committee; **not yet adopted**. Not legal advice. The legal points are quoted from the Data Protection Act, 2019 and the ODPC's 2025 guidance on children's data. They must be checked by a qualified person, and against the ODPC's July 2026 guidance note on AI, which I could not retrieve for this draft.
+> **Status: draft v0.2 for review.** Prepared for GPAK's management and advisory committee; **not yet adopted**. Not legal advice. The legal points are quoted from the Data Protection Act, 2019, the ODPC's 2025 guidance on children's data and the ODPC's *Guidance Note on Artificial Intelligence* (November 2026). They must be checked by a qualified person.
 
 ## What is in it
 
 | Document | What it is for | Who uses it |
 |---|---|---|
 | [AI use policy](kit/01_ai_use_policy.md) | One core rule (no participant information in AI tools unless the tool and use are approved for it), then green / amber / red uses, accounts, transparency, incidents, roles, training | Everyone; adopted by management |
-| [Risk register](kit/02_risk_register.md) ([CSV](kit/02_risk_register.csv)) | 16 risks with an example each, likelihood × impact before and after controls, owner and the section of the Act | Data Protection Lead, advisory committee |
+| [Risk register](kit/02_risk_register.md) ([CSV](kit/02_risk_register.csv)) | 17 risks with an example each, likelihood × impact before and after controls, owner and the section of the Act | Data Protection Lead, advisory committee |
 | [Staff decision guide](kit/03_staff_decision_guide.md) · [Kiswahili](kit/03b_mwongozo_wa_wafanyakazi_kiswahili.md) | Five yes/no questions and ten worked examples, on one printed page | Mentors and programme staff, on their phones |
 | [Evaluation template](kit/04_evaluation_template.md) | How to test an AI use on 20–50 examples before adopting it, with "good enough" set in advance, and a worked example | Whoever proposes a new AI use |
 | [DPIA screening](kit/05_dpia_screening.md) | Ten questions that decide whether an AI use needs a full data protection impact assessment, plus a de-identification checklist | Data Protection Lead |
@@ -30,6 +30,7 @@ Most AI tools process what you type on servers outside Kenya. Under the Data Pro
 - **Honest about the law.** Each legal statement is quoted from the Act. Questions the text does not settle are listed for an adviser, not guessed: consent for under-18 mothers estranged from their parents, the s.33(4) counselling and child-protection exemption, and which s.46 condition covers an NGO holding referral outcomes.
 - **People decide about people.** AI may not decide eligibility, follow-up or risk for a girl, or handle safeguarding disclosures (s.35 and the safeguarding policy).
 - **Evaluate before adopting.** The evaluation template asks for success criteria to be written down before testing, and its worked example draws on my [MEAL data assistant](https://github.com/gondamol/meal-data-assistant) project, where checking each number against its source caught invented figures.
+- **Checked against the regulator's AI guidance.** The ODPC's November 2026 note treats a request to an offshore AI model as a cross-border transfer, even when brief, and treats any AI use on children's or health data as high-risk whatever the organisation's size. Version 0.2 adds what follows from that: a register of AI tools that includes AI features inside existing software, controls on unapproved ("shadow") AI, and a list of what it would take to approve a tool for participant data.
 - **No-blame reporting.** The Act gives 72 hours to notify the Data Commissioner of a breach with a real risk of harm (s.43). That deadline is only met if staff report their own mistakes the same day.
 
 ## Checks
@@ -49,12 +50,11 @@ python tools/build.py          # dist/*.docx and *.pdf (needs pandoc; PDFs need 
 
 ## Adapting it for another organisation
 
-Replace "GPAK Girls" and the roles in section 9 of the policy. Rewrite the examples in the decision guide using your own daily tasks. Re-score the risk register with your team, since likelihood depends on how your staff actually work. Keep the core rule and the legal references unless your adviser says otherwise.
+Replace "GPAK Girls" and the roles in section 10 of the policy. Rewrite the examples in the decision guide using your own daily tasks. Re-score the risk register with your team, since likelihood depends on how your staff actually work. Keep the core rule and the legal references unless your adviser says otherwise.
 
 ## Limitations
 
 - A draft by one person, not yet reviewed by GPAK's staff, management, advisory committee or a lawyer.
-- The ODPC's July 2026 AI guidance note was not reviewed.
 - The likelihood and impact scores are my judgement from working with small NGOs, not measured.
 - Kenyan law only; other countries need their own legal section.
 

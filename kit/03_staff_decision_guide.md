@@ -1,6 +1,6 @@
 ---
 title: "Can I use AI for this?"
-subtitle: "GPAK Girls · Staff decision guide · Draft v0.1"
+subtitle: "GPAK Girls · Staff decision guide · Draft v0.2"
 ---
 
 Answer the questions in order. Stop at the first STOP.

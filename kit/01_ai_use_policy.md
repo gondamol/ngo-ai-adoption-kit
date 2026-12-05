@@ -1,9 +1,9 @@
 ---
 title: "AI Use Policy"
-subtitle: "GPAK Girls · Draft v0.1 for review · December 2026"
+subtitle: "GPAK Girls · Draft v0.2 for review · December 2026"
 ---
 
-> **Status.** This is a draft prepared for GPAK Girls' management and advisory committee. It has not been adopted. It is not legal advice: the legal points summarise the Data Protection Act, 2019 and the ODPC's 2025 guidance on children's data, and should be checked by someone qualified before adoption, together with the ODPC's guidance note on artificial intelligence (July 2026).
+> **Status.** This is a draft prepared for GPAK Girls' management and advisory committee. It has not been adopted. It is not legal advice: the legal points summarise the Data Protection Act, 2019, the ODPC's 2025 guidance on children's data and the ODPC's *Guidance Note on Artificial Intelligence* (November 2026), and should be checked by someone qualified before adoption.
 
 ## 1. Why we have this policy
 
@@ -40,6 +40,8 @@ Any software that generates or analyses text, images, audio or video, or makes p
 - sensitive personal data may be processed outside Kenya **only with the person's consent and confirmation of appropriate safeguards** (s.49(1)).
 
 Most AI tools process what you type on servers outside Kenya. Pasting a girl's case note into one would usually be a transfer of her sensitive data out of Kenya, without her consent and without the safeguards the Act requires.
+
+The ODPC's *Guidance Note on Artificial Intelligence* (November 2026) says this directly: sending a request to an AI model hosted outside Kenya "is a transfer of personal data and should be assessed accordingly, including where the transfer is transient". It also says that any AI system processing sensitive data or children's data is high-risk, and must have safeguards "proportionate to the actual risk, irrespective of its size or resources". Being a small organisation does not lower the bar for the girls' data.
 
 ## 5. Uses by colour
 
@@ -80,7 +82,9 @@ Ask the MEAL lead (for data) or the Director (for everything else) first, and re
 ## 6. Accounts and settings
 
 - Use GPAK organisational accounts for approved tools, with two-step login on.
-- Where a tool lets you, switch off the use of our inputs to train its models, and switch off chat history for sensitive drafting.
+- Where a tool lets you, switch off the use of our inputs to train its models, and switch off chat history for sensitive drafting. The ODPC's AI guidance note expects organisations to check this and configure tools to prevent it.
+- AI features that appear inside software we already use (email, documents, WhatsApp, survey or case-management tools) count as AI tools. The Data Protection Lead adds them to the [approved uses register](06_approved_uses_register.md) before anyone uses them on GPAK work, and switches them off where they would see participant information.
+- Do not use AI tools for GPAK work that are not on the register or covered by the green list. The ODPC calls this "shadow" AI and expects organisations to control it.
 - Do not install AI browser extensions or meeting "note-taker" bots that join calls, record or read your screen without the Director's approval. Meetings about individual girls must never be recorded by AI note-takers.
 - On shared phones, sign out of AI apps after use.
 
@@ -89,6 +93,7 @@ Ask the MEAL lead (for data) or the Director (for everything else) first, and re
 - When AI helped write a document that goes outside GPAK, the author still owns every word. Where a funder or partner asks, we say how AI was used.
 - We never use AI to produce data, results or testimonies we did not collect.
 - Participants are told, in our privacy notice and consent process, if any approved AI tool will ever process their de-identified information, and what for.
+- If GPAK ever approves a tool that talks to girls, guardians or the public, it must tell them plainly that they are talking to an AI, as the ODPC's AI guidance note requires.
 
 ## 8. If something goes wrong
 
@@ -101,27 +106,39 @@ If participant information was entered into an AI tool by mistake, or an AI tool
 
 Reporting a mistake quickly is what we ask. Nobody will be disciplined for reporting their own honest mistake promptly.
 
-## 9. Roles
+## 9. What it would take to approve a tool for participant data
+
+No tool is approved for participant data today (section 4). Before one could be, the Director and the Data Protection Lead would need all of the following, which together meet the Act and the ODPC's AI guidance note:
+
+1. **A full DPIA.** The guidance note asks for one for any AI system that processes children's data, so the [DPIA screening](05_dpia_screening.md) will always lead to a full DPIA here. It must record how the use serves the best interests of the girls who are children.
+2. **A transfer risk assessment** if any data leaves Kenya, recording the countries the data goes to, the safeguards, and the consent required for sensitive data (s.49(1)).
+3. **A written agreement with the provider** with the terms in the [tool checklist](06_approved_uses_register.md): the provider acts only on our instructions (s.42(2)), does not train its models on our data, tells us of a breach within 48 hours, and deletes or returns our data at the end.
+4. **A person reviews every output** that concerns an individual girl before it is used, and no decision about her is made by the tool (s.35).
+5. **A named accountable person** and an entry in the register, with the date of the last assessment.
+6. **A way for a girl or her guardian to raise a concern** about how the tool used her information, and to get an answer.
+
+## 10. Roles
 
 | Role | Responsibility |
 |---|---|
-| Director | Owns this policy; approves amber uses outside data; decides on chatbots or any participant-facing AI |
-| Data Protection Lead (MEAL lead for now) | Approves amber data uses; runs DPIA screenings; keeps the approved uses register and incident log; first contact for incidents |
+| Director | Owns this policy; approves amber uses outside data; decides on chatbots or any participant-facing AI; the named senior officer accountable for each AI tool on the register |
+| Data Protection Lead (MEAL lead for now) | Approves amber data uses; runs DPIA screenings and transfer risk assessments; keeps the approved uses register and incident log; first contact for incidents |
 | All staff, mentors and volunteers | Follow this policy; complete the training; report incidents the same day |
-| Advisory committee | Reviews this policy and the risk register at least once a year |
+| Advisory committee | Reviews this policy and the risk register at least once a year, with a short report on the AI tools in use, their risk class and any incidents |
 
-## 10. Training
+## 11. Training
 
 Everyone completes a short session on this policy within one month of adoption or of joining, including the decision guide and the "what counts as participant information" examples. Mentors receive the session in Dholuo or Kiswahili.
 
-## 11. Links to other GPAK documents
+## 12. Links to other GPAK documents
 
 This policy works together with the MEAL framework (participant codes, the locked names file, small-number rules), the safeguarding and PSEA policy, and GPAK's data protection registration with the Office of the Data Protection Commissioner, which is in progress.
 
-## 12. Review
+## 13. Review
 
 This policy is reviewed every 12 months, or sooner when the law or ODPC guidance changes, when GPAK adopts a new AI tool, or after a serious incident.
 
 | Version | Date | Change |
 |---|---|---|
 | 0.1 | December 2026 | First draft for review |
+| 0.2 | December 2026 | Checked against the ODPC's Guidance Note on Artificial Intelligence (November 2026): transient transfers, AI features inside existing software, shadow AI, section 9 on approving a tool, register fields, reporting to the advisory committee |

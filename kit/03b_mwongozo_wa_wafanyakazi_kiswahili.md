@@ -1,6 +1,6 @@
 ---
 title: "Je, naweza kutumia AI kwa kazi hii?"
-subtitle: "GPAK Girls · Mwongozo wa wafanyakazi · Rasimu v0.1"
+subtitle: "GPAK Girls · Mwongozo wa wafanyakazi · Rasimu v0.2"
 ---
 
 > **Rasimu ya tafsiri.** Tafsiri hii iliandaliwa kutoka toleo la Kiingereza na lazima ikaguliwe na mfanyakazi anayezungumza Kiswahili kwa ufasaha kabla ya kutumika. Hii ndiyo kanuni ileile ambayo sera inaweka kwa tafsiri zote za AI.

@@ -47,7 +47,7 @@ def register_markdown() -> str:
     lines = [
         "---",
         'title: "AI risk register"',
-        'subtitle: "GPAK Girls · Draft v0.1 · generated from 02_risk_register.csv"',
+        'subtitle: "GPAK Girls · Draft v0.2 · generated from 02_risk_register.csv"',
         "---",
         "",
         (

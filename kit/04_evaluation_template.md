@@ -1,6 +1,6 @@
 ---
 title: "Evaluating an AI use before we adopt it"
-subtitle: "GPAK Girls · Evaluation template · Draft v0.1"
+subtitle: "GPAK Girls · Evaluation template · Draft v0.2"
 ---
 
 Use this template before an amber use becomes routine, or before GPAK pays for an AI tool. The question is not "is the tool impressive?" but "does it do this job well enough, safely, and better than what we do now?"

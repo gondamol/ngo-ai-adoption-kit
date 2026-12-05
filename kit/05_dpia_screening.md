@@ -1,9 +1,9 @@
 ---
 title: "DPIA screening for an AI use"
-subtitle: "GPAK Girls · Draft v0.1"
+subtitle: "GPAK Girls · Draft v0.2"
 ---
 
-Section 31 of the Data Protection Act, 2019 requires a data protection impact assessment **before** processing that "is likely to result in high risk to the rights and freedoms of a data subject". The ODPC's 2025 guidance on children's data says a DPIA is needed before processing sensitive data relating to children where it is likely to be high risk, and gives health data as an example of high-risk processing.
+Section 31 of the Data Protection Act, 2019 requires a data protection impact assessment **before** processing that "is likely to result in high risk to the rights and freedoms of a data subject". The ODPC's 2025 guidance on children's data says a DPIA is needed before processing sensitive data relating to children where it is likely to be high risk, and gives health data as an example of high-risk processing. The ODPC's *Guidance Note on Artificial Intelligence* (November 2026) goes further: an organisation should "conduct a DPIA for any such artificial intelligence system" that processes children's data, and record how the use serves the child's best interests. So at GPAK a "yes" to question 3 always means a full DPIA.
 
 Almost all of GPAK's participant data is health data about girls, many of them children, so **any AI use that touches participant-level data, even de-identified, starts with this screening.** The screening decides whether a full DPIA is needed. It does not replace one.
 
@@ -26,7 +26,7 @@ Answer yes or no. **Any "yes" in questions 1 to 6 means a full DPIA before going
 | 1 | Will the tool see information that could identify a participant, alone or combined with other information? | | |
 | 2 | Does the data include health, HIV, pregnancy, sexual or family information (sensitive personal data, s.2)? | | |
 | 3 | Is any participant under 18 (a child), or could be? | | |
-| 4 | Will the data be processed outside Kenya? (Sensitive data needs consent and appropriate safeguards, s.49(1).) | | |
+| 4 | Will the data be processed outside Kenya, even briefly? (Sensitive data needs consent and appropriate safeguards, s.49(1); the ODPC's AI guidance note counts a request to an offshore model as a transfer and asks for a transfer risk assessment and a record of the countries.) | | |
 | 5 | Will the output be used to make or influence a decision about a person (s.35)? | | |
 | 6 | Will the tool interact directly with participants or guardians? | | |
 | 7 | Does the vendor keep inputs, or use them to train models? | | |
